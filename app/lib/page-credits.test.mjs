@@ -94,10 +94,10 @@ test('the person leads the line and the roles follow, so names start at one edge
 
 test('an anonymous credit is a sentence about a person, not set as their name', () => {
   const html = credits([event({ summary: SUMMARY, credits: [credit(null)] })])
-  assert.match(html, /<span class="page-credit__anon">নাম প্রকাশ করেননি<\/span>/)
+  assert.match(html, /<span class="page-credit__anon">নাম প্রকাশ করা হয়নি<\/span>/)
   assert.equal(html.includes('page-credit__person'), false)
   assert.equal(html.includes('/contributors/'), false)
-  assert.match(credits([event({ summary: SUMMARY, credits: [credit(null)] })], 'en'), /Chose not to be named/)
+  assert.match(credits([event({ summary: SUMMARY, credits: [credit(null)] })], 'en'), /Name not published/)
 })
 
 test('an anonymous credit beside a named one hides only the anonymous person', () => {
