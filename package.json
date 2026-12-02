@@ -86,7 +86,7 @@
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "robots-parser": "^3.0.1",
-    "sharp": "^0.35.6",
+    "sharp": "^0.35.5",
     "typescript": "^5.9.3",
     "unified": "^11.0.5",
     "wrangler": "^4.131.2",
