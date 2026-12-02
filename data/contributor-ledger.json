@@ -619,6 +619,59 @@
           ]
         }
       ]
+    },
+    {
+      "id": "github-pr-150",
+      "acceptedAt": "2026-12-02",
+      "sourceType": "github-pr",
+      "sourceRef": 150,
+      "locales": [
+        "bn"
+      ],
+      "evidenceUrl": "https://github.com/Deshi-Startup/deshistartup/pull/150",
+      "summary": {
+        "bn": "বিকাশের কেস স্টাডিতে দুই জায়গায় ‘মোট’ শব্দের বানান ঠিক করা",
+        "en": "Corrected the Bangla spelling of the glossary term for moat in two places in the bKash case study"
+      },
+      "targetPaths": [
+        "/case-studies/bkash"
+      ],
+      "credits": [
+        {
+          "mode": "anonymous",
+          "roles": [
+            "editor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-pr-149",
+      "acceptedAt": "2026-12-02",
+      "sourceType": "github-pr",
+      "sourceRef": 149,
+      "locales": [
+        "bn",
+        "en"
+      ],
+      "evidenceUrl": "https://github.com/Deshi-Startup/deshistartup/pull/149",
+      "summary": {
+        "bn": "সহজের বাস ও ট্রেনের টিকিট বিক্রি নিয়ে তথ্য ঘেঁটে বাংলা ও ইংরেজিতে কেস স্টাডি লেখা",
+        "en": "Researched, wrote and translated the Shohoz case study on bus and rail ticketing"
+      },
+      "targetPaths": [
+        "/case-studies/shohoz"
+      ],
+      "credits": [
+        {
+          "mode": "anonymous",
+          "roles": [
+            "author",
+            "researcher",
+            "translator"
+          ]
+        }
+      ]
     }
   ]
 }

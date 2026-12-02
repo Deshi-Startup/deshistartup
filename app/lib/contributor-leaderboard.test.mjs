@@ -79,18 +79,18 @@ test('prepares empty, one-person, two-person and 250-person snapshots', () => {
   }
 })
 
-test('prepares the committed five-person, nineteen-event baseline', () => {
+test('prepares the committed five-person, twenty-one-event baseline', () => {
   const current = JSON.parse(fs.readFileSync(new URL('../generated/contributors.json', import.meta.url), 'utf8'))
   const view = prepareContributorSnapshot(current)
   assert.deepEqual(view.totals, {
     contributors: 5,
-    acceptedEvents: 19,
-    pagesImproved: 45,
+    acceptedEvents: 21,
+    pagesImproved: 46,
     roleCategories: {
-      author: 14,
-      editor: 3,
-      translator: 4,
-      researcher: 4,
+      author: 15,
+      editor: 4,
+      translator: 5,
+      researcher: 5,
       'operational-insight': 0,
       reviewer: 0,
       product: 4

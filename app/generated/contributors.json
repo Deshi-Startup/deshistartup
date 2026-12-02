@@ -1,16 +1,16 @@
 {
   "schemaVersion": 3,
   "repository": "Deshi-Startup/deshistartup",
-  "refreshedAt": "2026-10-25T22:25:44.024Z",
+  "refreshedAt": "2026-12-02T10:37:58.899Z",
   "totals": {
     "contributors": 5,
-    "acceptedEvents": 19,
-    "pagesImproved": 45,
+    "acceptedEvents": 21,
+    "pagesImproved": 46,
     "roleCategories": {
-      "author": 14,
-      "editor": 3,
-      "translator": 4,
-      "researcher": 4,
+      "author": 15,
+      "editor": 4,
+      "translator": 5,
+      "researcher": 5,
       "operational-insight": 0,
       "reviewer": 0,
       "product": 4
@@ -873,6 +873,77 @@
             "author",
             "translator",
             "product"
+          ],
+          "review": null
+        }
+      ]
+    },
+    {
+      "id": "github-pr-150",
+      "acceptedAt": "2026-12-02",
+      "sourceType": "github-pr",
+      "attribution": null,
+      "locales": [
+        "bn"
+      ],
+      "evidenceUrl": "https://github.com/Deshi-Startup/deshistartup/pull/150",
+      "summary": {
+        "bn": "বিকাশের কেস স্টাডিতে দুই জায়গায় ‘মোট’ শব্দের বানান ঠিক করা",
+        "en": "Corrected the Bangla spelling of the glossary term for moat in two places in the bKash case study"
+      },
+      "targets": [
+        {
+          "path": "/case-studies/bkash",
+          "title": {
+            "bn": "বিকাশ",
+            "en": "bKash"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "mode": "anonymous",
+          "profileId": null,
+          "organizationId": null,
+          "roles": [
+            "editor"
+          ],
+          "review": null
+        }
+      ]
+    },
+    {
+      "id": "github-pr-149",
+      "acceptedAt": "2026-12-02",
+      "sourceType": "github-pr",
+      "attribution": null,
+      "locales": [
+        "bn",
+        "en"
+      ],
+      "evidenceUrl": "https://github.com/Deshi-Startup/deshistartup/pull/149",
+      "summary": {
+        "bn": "সহজের বাস ও ট্রেনের টিকিট বিক্রি নিয়ে তথ্য ঘেঁটে বাংলা ও ইংরেজিতে কেস স্টাডি লেখা",
+        "en": "Researched, wrote and translated the Shohoz case study on bus and rail ticketing"
+      },
+      "targets": [
+        {
+          "path": "/case-studies/shohoz",
+          "title": {
+            "bn": "সহজ",
+            "en": "Shohoz"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "mode": "anonymous",
+          "profileId": null,
+          "organizationId": null,
+          "roles": [
+            "author",
+            "researcher",
+            "translator"
           ],
           "review": null
         }
