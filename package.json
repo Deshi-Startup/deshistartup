@@ -70,7 +70,7 @@
     "@milkdown/kit": "^7.21.2",
     "jose": "^6.2.12",
     "maplibre-gl": "^6.9.1",
-    "next": "^15.5.25",
+    "next": "^15.5.29",
     "nextra": "^4.6.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
@@ -86,7 +86,7 @@
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "robots-parser": "^3.0.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.5",
     "typescript": "^5.9.3",
     "unified": "^11.0.5",
     "wrangler": "^4.131.2",
