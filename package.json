@@ -89,7 +89,7 @@
     "sharp": "^0.35.5",
     "typescript": "^5.9.3",
     "unified": "^11.0.5",
-    "wrangler": "^4.131.2",
+    "wrangler": "^4.170.0",
     "yaml": "^2.9.1"
   },
   "overrides": {
@@ -97,7 +97,7 @@
       "@xmldom/xmldom": "^0.9.12"
     },
     "postcss": "^8.5.23",
-    "dompurify": "^3.4.13",
+    "dompurify": "^3.5.1",
     "mermaid": "^11.16.1",
     "sharp": "$sharp"
   }
