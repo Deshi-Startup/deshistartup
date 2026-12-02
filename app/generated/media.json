@@ -188,6 +188,15 @@
     "remote": true,
     "uploadedAt": "2026-09-14T17:14:56.262Z"
   },
+  "/media/og/bn/case-studies/shohoz.png": {
+    "key": "og/bn/case-studies/shohoz.cb2a62602154.png",
+    "w": 1200,
+    "h": 630,
+    "bytes": 45874,
+    "sha": "cb2a62602154",
+    "remote": true,
+    "uploadedAt": "2026-12-02T10:26:29.479Z"
+  },
   "/media/og/bn/case-studies/shopup-silq.png": {
     "key": "og/bn/case-studies/shopup-silq.03877f61a597.png",
     "w": 1200,
@@ -313,6 +322,15 @@
     "sha": "e16e20f8dcbc",
     "remote": true,
     "uploadedAt": "2026-09-14T17:14:28.393Z"
+  },
+  "/media/og/en/case-studies/shohoz.png": {
+    "key": "og/en/case-studies/shohoz.305c28b2e25a.png",
+    "w": 1200,
+    "h": 630,
+    "bytes": 44586,
+    "sha": "305c28b2e25a",
+    "remote": true,
+    "uploadedAt": "2026-12-02T10:26:31.262Z"
   },
   "/media/og/en/case-studies/shopup-silq.png": {
     "key": "og/en/case-studies/shopup-silq.5248042f2457.png",
