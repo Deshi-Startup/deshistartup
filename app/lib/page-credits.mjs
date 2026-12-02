@@ -97,7 +97,7 @@ export function pageCreditsHtml({ events, locale, profileById, organizationById,
   // "accepted work" and "affiliation at the time" are the words a process uses
   // about itself; these are the words a reader would use about the page.
   const heading = isEn ? 'Contribution details' : 'অবদানের বিস্তারিত'
-  const anonymousLabel = isEn ? 'Chose not to be named' : 'নাম প্রকাশ করেননি'
+  const anonymousLabel = isEn ? 'Name not published' : 'নাম প্রকাশ করা হয়নি'
   const evidence = isEn ? 'See the source' : 'সোর্স দেখে নিন'
   const added = isEn ? 'Added' : 'যোগ হয়েছে'
   const affiliation = isEn ? 'Worked at' : 'তখন কাজ করতেন'

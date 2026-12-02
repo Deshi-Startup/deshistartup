@@ -1067,7 +1067,7 @@ test('public snapshot validation rejects a profile value that would be silently 
   )
 })
 
-test('the authored current ledger reconciles to five contributors and nineteen accepted events', async () => {
+test('the authored current ledger reconciles to five contributors and twenty-one accepted events', async () => {
   const [currentLedger, currentPolicy, catalog] = await Promise.all([
     fs.readFile(path.join(root, 'data', 'contributor-ledger.json'), 'utf8').then(JSON.parse),
     fs.readFile(path.join(root, 'data', 'contributors-policy.json'), 'utf8').then(JSON.parse),
@@ -1096,7 +1096,9 @@ test('the authored current ledger reconciles to five contributors and nineteen a
     pull(106, 'sajidhasan054', { merged_at: '2026-09-10T23:55:08Z' }),
     pull(107, 'sajidhasan054', { merged_at: '2026-09-11T10:59:43Z' }),
     pull(140, 'shmukit', { merged_at: '2026-10-16T19:26:41Z' }),
-    pull(145, 'sajidhasan054', { merged_at: '2026-10-25T22:20:15Z' })
+    pull(145, 'sajidhasan054', { merged_at: '2026-10-25T22:20:15Z' }),
+    pull(150, 'mahmud035', { merged_at: '2026-12-02T09:48:38Z' }),
+    pull(149, 'mahmud035', { merged_at: '2026-12-02T10:37:22Z' })
   ]
   const contributorMedia = {
     '/media/contributors/shoumik-shahriar.webp': {
@@ -1131,8 +1133,8 @@ test('the authored current ledger reconciles to five contributors and nineteen a
     })
   })
   assert.equal(snapshot.totals.contributors, 5)
-  assert.equal(snapshot.totals.acceptedEvents, 19)
-  assert.equal(snapshot.totals.pagesImproved, 45)
+  assert.equal(snapshot.totals.acceptedEvents, 21)
+  assert.equal(snapshot.totals.pagesImproved, 46)
   assert.equal(snapshot.unattributedCount, 0)
   assert.deepEqual(snapshot.events.find((event) => event.id === 'github-pr-140').credits, [{
     mode: 'anonymous', profileId: null, organizationId: null,
