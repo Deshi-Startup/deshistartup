@@ -97,7 +97,7 @@
       "@xmldom/xmldom": "^0.9.12"
     },
     "postcss": "^8.5.23",
-    "dompurify": "^3.4.13",
+    "dompurify": "^3.5.1",
     "mermaid": "^11.16.1",
     "sharp": "$sharp"
   }
